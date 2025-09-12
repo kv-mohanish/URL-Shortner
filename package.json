@@ -1,0 +1,29 @@
+{
+  "name": "url-shortener-portfolio",
+  "version": "1.0.0",
+  "description": "A simple URL shortener built with Node.js, Express, and Firebase for a portfolio.",
+  "main": "api/index.js",
+  "scripts": {
+    "start": "node api/index.js",
+    "dev": "nodemon api/index.js"
+  },
+  "keywords": [
+    "url-shortener",
+    "nodejs",
+    "express",
+    "firebase",
+    "vercel"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "ejs": "^3.1.9",
+    "express": "^4.18.2",
+    "firebase-admin": "^12.0.0",
+    "nanoid": "^3.3.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

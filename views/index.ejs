@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickLink | URL Shortener</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/public/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans flex items-center justify-center min-h-screen">
+
+    <div class="w-full max-w-lg px-4">
+        <header class="text-center mb-10">
+            <h1 class="text-5xl font-bold text-slate-900">QuickLink</h1>
+            <p class="text-slate-500 mt-2">The fastest and simplest way to shorten your links.</p>
+        </header>
+
+        <main>
+            <div class="bg-white p-6 sm:p-8 rounded-2xl shadow-lg">
+                <form id="shortenForm">
+                    <label for="urlInput" class="block text-sm font-medium text-slate-600 mb-2">Enter your long URL</label>
+                    <div class="flex flex-col sm:flex-row gap-3">
+                        <input type="url" id="urlInput" name="originalUrl" placeholder="https://example.com/very/long/url/to/shorten" class="flex-grow w-full px-4 py-2 text-slate-700 bg-slate-100 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition" required>
+                        <button type="submit" id="submitButton" class="bg-blue-600 text-white font-semibold py-2 px-6 rounded-lg hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 transition duration-200 ease-in-out disabled:opacity-50 disabled:cursor-not-allowed">
+                            Shorten
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Error Message Display -->
+                <div id="errorMessage" class="hidden mt-4 bg-red-100 border border-red-300 text-red-700 px-4 py-3 rounded-lg">
+                    <span id="errorText"></span>
+                </div>
+
+                <!-- Success Message Display -->
+                <!-- THIS IS THE PART THAT IS LIKELY NOT SHOWING. CHECK THE IDs -->
+                <div id="result" class="hidden mt-6 p-4 bg-slate-100 rounded-lg border border-slate-200">
+                    <p class="font-medium text-slate-800">Your shortened link is ready!</p>
+                    <a href="#" id="shortUrlLink" target="_blank" class="block text-blue-600 text-lg font-semibold truncate hover:underline my-1"></a>
+                    <p id="originalUrlText" class="text-xs text-slate-500 truncate"></p>
+                    <a href="#" id="statsLink" class="inline-block text-sm text-slate-600 hover:underline mt-3">View link statistics &raquo;</a>
+                </div>
+
+            </div>
+        </main>
+
+        <footer class="text-center mt-8">
+            <p class="text-sm text-slate-400"> shortened for FREE. No ADS.</p>
+        </footer>
+    </div>
+
+    <script src="/public/script.js"></script>
+</body>
+</html>
+

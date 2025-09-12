@@ -1,0 +1,11 @@
+/* public/styles.css */
+/* Using Tailwind for most styles, but you can add custom overrides here. */
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Custom focus ring color for better branding */
+input:focus, button:focus {
+    --tw-ring-color: #3b82f6; /* Tailwind's blue-500 */
+}
